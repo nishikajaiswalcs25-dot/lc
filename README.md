@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/nishikajaiswalcs25-dot/lc/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nishikajaiswalcs25-dot/lc/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/nishikajaiswalcs25-dot/lc/tree/master/1768-merge-strings-alternately) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nishikajaiswalcs25-dot/lc/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/nishikajaiswalcs25-dot/lc/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2315-count-asterisks](https://github.com/nishikajaiswalcs25-dot/lc/tree/master/2315-count-asterisks) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/nishikajaiswalcs25-dot/lc/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nishikajaiswalcs25-dot/lc/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
 | ------- |
